@@ -305,7 +305,7 @@ function draw(i, cells) {
   gl.uniform1f(u('K'), Math.min(1, Math.sqrt((.06 + .007 * Math.min(12, w * at[i].z[0])) / heavy)));
   gl.drawArrays(gl.TRIANGLES, 0, 3);
   $('time').textContent = 't ' + (i / 12).toFixed(2).padStart(5, '0') + 's';
-  $('hud').innerHTML = '@Adhil\n' + at[i].hud.map(([k, v]) => `<i>${k}</i>${v && ' ' + v}`).join('   ') + `\n<i>letters</i> ${at[i].letters}`;
+  $('hud').innerHTML = '' + at[i].hud.map(([k, v]) => `<i>${k}</i>${v && ' ' + v}`).join('   ') + `\n<i>letters</i> ${at[i].letters}`;
   shown = i; $('load').hidden = true;
 }
 function tick(now) {
